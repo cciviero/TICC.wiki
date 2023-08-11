@@ -1,3 +1,3 @@
-01) Downloading seismic data
+Step to the tomography inversion
 
 
