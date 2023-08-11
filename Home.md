@@ -1,3 +1,3 @@
-Step to the tomography inversion
+Steps to the tomography inversion
 
 
