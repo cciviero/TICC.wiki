@@ -1,1 +1,0 @@
-Steps to download and process seismic data
