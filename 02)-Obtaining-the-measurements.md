@@ -1,4 +1,4 @@
-A) Go in the ffprocessing folder
+A) Go into the ffprocessing folder
 
 B) Add a list of events that we want to process in the selected_events.txt file
 
