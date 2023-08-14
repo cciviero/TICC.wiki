@@ -1,4 +1,15 @@
-run add_eventx.py
-1. get your input/input...ini file right
-1. run raydata_raymatrix.py:
-    * python raydata_raymatrix.py input/input_raydata_raymatrix.ini
+A) Go into ray data_matrix folder
+
+B) Go into pray_data_matrix folder
+
+C) run add_events.py (it generates the event list given the folder with measurements)
+
+D) edit your input/input...ini file (see e.g. my input_raydata_raymatrix_P_eu_tomo2012.ini for Europe)
+
+E) run python raydata_raymatrix.py input/input_raydata_raymatrix.ini
+
+Remember:
+
+- you need the file bpf.omega_m inside your folder with measurements. This file contains the filters to get the kernels);
+
+- you need the initial grid (to start with a coarse spacing) in the form of files vertices.h4 and facets.h4 to put inside src_raydata_raymatrix/files ( in the example the grid is 400 km).
