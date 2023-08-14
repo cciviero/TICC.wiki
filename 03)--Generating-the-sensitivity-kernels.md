@@ -1,3 +1,5 @@
+The use of sensitivity kernels allows us to properly distribute the sensitivity of a given seismic phase with a specific frequency content into the mantle.
+
 A) Go into ray data_matrix folder
 
 B) Go into pray_data_matrix folder
