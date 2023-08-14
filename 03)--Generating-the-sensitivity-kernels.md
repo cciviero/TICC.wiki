@@ -2,7 +2,7 @@ The use of sensitivity kernels allows us to properly distribute the sensitivity 
 
 A) Go into ray data_matrix folder
 
-B) Go into pray_data_matrix folder
+B) Go into pyray_data_matrix folder
 
 C) run add_events.py (it generates the event list given the folder with measurements)
 
