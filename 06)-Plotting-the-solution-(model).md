@@ -1,0 +1,16 @@
+A) in solvetomo folder edit the script plot_tomo_vtk.py to create the vtk files to plot:
+
+- put the path to the solution (inside the sd folder) and to the raymatrix files
+
+B) run python plot_tomo_vtk.py
+
+C) edit plt_Lcurve.py to create the L curve plots with the correct paths:
+
+- path to the sd folder
+
+- important: put the number of measurements in nrow (line 93) that you can find in the diagnostics file)
+
+D) run python plt_Lcurve.py
+
+
+
