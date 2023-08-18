@@ -1,9 +1,16 @@
 A) Go to solvetomo folder
 
-B) edit the script run_solvetomo.py
+B) edit the script run_solvetomo.py changing again the two paths for the input folder (from assemblin matrix step) and output folder.
 
+C) decide the number of iterations
+
+D) run python run_solvetomo.py
 
 
 Remember:
+
+- deactivate conda env ticc38 to run the inversion ( in my case it doesn't work with the fortran version I have in ticc38!)
+
+- indent (line 78) must be the same as what defines in assemble_matrix
 
 - make sure you have the correct mpi in lines 34-35 (you can choose between mpif90.openmpi/mpirun.openmpi or mpifort/mpiexec)
