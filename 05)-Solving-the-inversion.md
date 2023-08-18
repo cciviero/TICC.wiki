@@ -1,10 +1,12 @@
 A) Go to solvetomo folder
 
-B) edit the script run_solvetomo.py changing again the two paths for the input folder (from assemblin matrix step) and output folder.
+B) edit the script run_solvetomo.py changing again the two paths for the input folder (from assembling matrix step) and output folder.
 
 C) decide the number of iterations
 
 D) run python run_solvetomo.py
+
+E) check the best values for Xi and decide which solution to plot
 
 
 Remember:
