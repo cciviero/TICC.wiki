@@ -8,7 +8,7 @@ C) edit plt_Lcurve.py to create the L curve plots with the correct paths:
 
 - path to the sd folder
 
-- important: put the number of measurements in nrow (line 93) that you can find in the diagnostics file)
+- important: put the number of measurements in nrow (line 93) that you can find in the diagnostics file in the sd folder inside the inversion folder
 
 D) run python plt_Lcurve.py
 
