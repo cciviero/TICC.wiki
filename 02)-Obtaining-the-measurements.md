@@ -10,6 +10,14 @@ Remember:
 
 - We need to download the source time functions dataset from the http://scardec.projects.sismo.ipgp.fr before running the processing code.
 
-- We need to download the 1D Syngine Earth reference model from http://ds.iris.edu/ds/products/syngine/. Shorter is the period more precise id the calculation but slower the computation. 1D model suggested: IASP91_2s (folder given by Maria, not in the SAGE website). To test the code, I suggest to use PREM_20s, which is much quicker.
+- We need to download the 1D Syngine Earth reference model from http://ds.iris.edu/ds/products/syngine/. Command to download it from terminal:
+mkdir IASP91_2s
+cd IASP91_2s
+mkdir PX PZ PX/Data PZ/Data
+wget -O PZ/Data/ordered_output.nc4 "http://ds.iris.edu/files/syngine/axisem/models/iasp91_2s/PZ/Data/ordered_output.nc4"
+(In my case, it doesn't work!)
+
+
+Shorter is the period more precise id the calculation but slower the computation. 1D model suggested: IASP91_2s (folder given by Maria for now). To test the code, I suggest to use PREM_20s, which is much quicker.
 
 - After downloading, some waveforms recorded by stations outside the region of interested could be included in the dataset (some servers ignore the rectangle region given). In order to avoid processing these data, remember to add the coordinates of the region in line 76 (real_rect) in the input file.
