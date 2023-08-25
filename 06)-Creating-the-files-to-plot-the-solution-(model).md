@@ -12,5 +12,9 @@ C) edit plt_Lcurve.py to create the L curve plots with the correct paths:
 
 D) run python plt_Lcurve.py
 
+Remember:
+
+- go back to the environment (in my case ticc38)
+
 
 
