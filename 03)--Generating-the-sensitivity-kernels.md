@@ -8,7 +8,7 @@ C) run add_events.py (it generates the event list given the folder with measurem
 
 D) edit your input/input...ini file (see e.g. my input_raydata_raymatrix_P_eu_tomo2012.ini for Europe)
 
-E) run python raydata_raymatrix.py input/input_raydata_raymatrix.ini
+E) run python raydata_raymatrix.py input/input_raydata_raymatrix.ini (deactivate the environment first otherwise the code doesn't compile > issue to resolve!)
 
 Remember:
 
