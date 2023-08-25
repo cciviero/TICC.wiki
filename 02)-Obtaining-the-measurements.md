@@ -21,3 +21,5 @@ wget -O PZ/Data/ordered_output.nc4 "http://ds.iris.edu/files/syngine/axisem/mode
 Shorter is the period more precise id the calculation but slower the computation. 1D model suggested: IASP91_2s (folder given by Maria for now). To test the code, I suggest to use PREM_20s, which is much quicker.
 
 - After downloading, some waveforms recorded by stations outside the region of interested could be included in the dataset (some servers ignore the rectangle region given). In order to avoid processing these data, remember to add the coordinates of the region in line 76 (real_rect) in the input file.
+
+- To edit line 32 of the input changing the name of the file
