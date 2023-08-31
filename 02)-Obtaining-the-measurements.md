@@ -4,7 +4,7 @@ B) Add a list of events that we want to process in the selected_events.txt file
 
 B) Edit the file input_file.in in the inputs folder (see e.g. the file input_ffprocessing_P.ini for tomography Europe) 
 
-C) run python ffprocessing.py inputs/input_file.ini
+C) run _either_ python ffprocessing.py inputs/input_file.ini _or_ mpiexec -np 4 python ffprocessing.py inputs/input_file.ini (job in parallel)
 
 Remember: 
 
