@@ -1,6 +1,6 @@
 A) Open ParaView
 
-B) Load state basic_earth_setup_v2.py (after you changed the paths) that you found in ParaViewFiles folder that is provided separately.This plots the global continental boundaries.
+B) Load state basic_earth_setup_v2.py (after you changed the paths) that you found in ParaViewFiles folder that is provided separately. This plots the global continental boundaries.
 
 C) Use the filter Transform to scale with the Earth's radius: 6371, 6371, 6371
 
