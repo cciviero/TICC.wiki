@@ -18,7 +18,7 @@ F) obtain depth slices using the filter Slice:
 
 - Slice Type: Sphere
 
-- Show Sphere: Center > 0
+- Show Sphere: Center > 0, radius > 6050
 
 - View > Animation; + botton; Slice Type - Radius; select e.g., 3482 and 6371
 
