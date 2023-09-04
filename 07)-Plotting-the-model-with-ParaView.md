@@ -4,7 +4,7 @@ B) Load state basic_earth_setup_v2.py (after you changed the paths) that you fou
 
 C) Use the filter Transform to scale with the Earth's radius: 6371, 6371, 6371
 
-D) Load the solution you wish in sd_0.3 folder (e.g., vel_08_solx.10.dlnVp.P_eutomo.vtk)
+D) Open the solution you wish in sd_0.3 folder (e.g., vel_08_solx.10.dlnVp.P_eutomo.vtk)
 
 E) Change the color scale in Mapping Data on the right side:
 
