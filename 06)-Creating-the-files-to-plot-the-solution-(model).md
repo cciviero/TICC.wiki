@@ -1,6 +1,8 @@
 A) in solvetomo folder edit the script plot_tomo_vtk.py to create the vtk files to plot:
 
-- put the path to the solution (inside the sd folder) and to the raymatrix files
+- to plot the solution: put the path to the solution (inside the sd folder) and to the raymatrix files
+
+- to plot the column density: put True in column_density and the path to the column density file in the ass folder (remember to comment out the other path otherwise it will be overwritten).
 
 B) run python plot_tomo_vtk.py
 
