@@ -6,6 +6,8 @@ B) Edit the file input_file.in in the inputs folder (see e.g. the file input_ffp
 
 C) run _either_ python ffprocessing.py inputs/input_file.ini _or_ mpiexec -np 4 python ffprocessing.py inputs/input_file.ini (job in parallel)
 
+D) if you want plot the time shift and cc histograms edit script plot_ffproc_output.py adding the path to the measurements (input path) and the path to the data (original path). It will create a folder stat_plots* inside the the folder with measurements.
+
 Remember: 
 
 - We need to download the source time functions dataset from the http://scardec.projects.sismo.ipgp.fr before running the processing code.
