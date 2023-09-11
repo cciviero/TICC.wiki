@@ -16,3 +16,5 @@ Remember:
 - indent (line 78) must be the same as what defines in assemble_matrix
 
 - make sure you have the correct mpi in lines 34-35 (you can choose between mpif90.openmpi/mpirun.openmpi or mpifort/mpiexec)
+
+- for ISC data, put number of cores more than 2!
