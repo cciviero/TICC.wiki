@@ -1,6 +1,6 @@
 Steps to download and process seismic data:
 
-A) create a new condo environment with Python3.8 installed in the server.
+A) create a new conda environment with Python3.8 installed in the server (mine named py38dmt). Remember to activate the env: source activate py38dmt)
 
 B) download thee obspyDMT tool (a fully automatic software toolbox for query, retrieval, processing and management of seismological data sets) following the link:
 
