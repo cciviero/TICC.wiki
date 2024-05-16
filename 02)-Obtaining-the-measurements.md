@@ -2,11 +2,11 @@ A) Go into the ffprocessing folder
 
 B) Add a list of events that we want to process in the selected_events.txt file
 
-B) Edit the file input_file.in in the inputs folder (see e.g. the file input_ffprocessing_P.ini for tomography Europe) 
+C) Edit the file input_file.in in the inputs folder (see e.g. the file input_ffprocessing_P.ini for tomography Europe). NB: if you want to process just some selected events put 'selected_events = True'; if you want to process an entire year put the flag 'selected_events = False' and add the chosen year in line 139, flag 'evproc_max_year'.
 
-C) run _either_ python ffprocessing.py inputs/input_file.ini _or_ mpiexec -np 4 python ffprocessing.py inputs/input_file.ini (job in parallel)
+D) run _either_ python ffprocessing.py inputs/input_file.ini _or_ mpiexec -np 4 python ffprocessing.py inputs/input_file.ini (job in parallel)
 
-D) if you want plot the time shift and cc histograms edit script plot_ffproc_output.py adding the path to the measurements (input path) and the path to the data (original path). It will create a folder stat_plots* inside the the folder with measurements.
+E) if you want plot the time shift and cc histograms edit script plot_ffproc_output.py adding the path to the measurements (input path) and the path to the data (original path). It will create a folder stat_plots* inside the the folder with measurements.
 
 Remember: 
 
