@@ -2,7 +2,8 @@ A) Go into the ffprocessing folder
 
 B) Add a list of events that we want to process in the selected_events.txt file
 
-C) Edit the file input_file.in in the inputs folder (see e.g. the file input_ffprocessing_P.ini for tomography Europe). NB: if you want to process just some selected events put 'selected_events = True'; if you want to process an entire year put the flag 'selected_events = False' and add the chosen year in line 139, flag 'evproc_max_year'.
+C) Edit the file input_file.in in the inputs folder (see e.g. the file input_ffprocessing_P.ini for tomography Europe). 
+NB: if you want to process just some selected events put 'selected_events = True'; if you want to process an entire year put the flag 'selected_events = False' and add the chosen year in line 139, flag 'evproc_max_year'.
 
 D) run _either_ python ffprocessing.py inputs/input_file.ini _or_ mpiexec -np 4 python ffprocessing.py inputs/input_file.ini (job in parallel)
 
