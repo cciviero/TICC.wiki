@@ -5,3 +5,15 @@ B) change the two paths in run_assemblematrix.py according to where you want to 
 C) make sure you have all the values of the corrections (ellipticity, crust, station elevation, Q-dispersion) as you want (e.g., hypocen_corr = [1, 20.0] where 20.0 is the shift in km)
 
 c) run python run_assemblematrix.py
+
+NOTE:
+
+If you want to merge two sets of measurements you need to:
+
+- create a new folder
+- copy/move the files (i) matrixT.P_*, (ii) raymatrix.info.T.P*, (iii) vertices.h4 and (iv) facets.h4 in the new folder
+- edit the add_master_mat and assemble_dir path indicating the new folder in both
+- change the indent (line 60) with a new one
+- run again python run_assemblematrix.py
+
+p.s. If you have a lot of measurements and not a powerful computer, it is possible to split the process 'year by year' and then merge the matrix of all years!
