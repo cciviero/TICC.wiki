@@ -11,7 +11,7 @@ NOTE:
 If you want to merge two sets of measurements you need to:
 
 - create a new folder
-- copy/move the files (i) matrixT.P_*, (ii) raymatrix.info.T.P*, (iii) vertices.h4 and (iv) facets.h4 in the new folder
+- copy/move the files (i) matrixT.*, (ii) raymatrix.info.T.*, (iii) vertices.h4 and (iv) facets.h4 in the new folder
 - edit the add_master_mat and assemble_dir path indicating the new folder in both
 - change the indent (line 60) with a new one
 - run again python run_assemblematrix.py
