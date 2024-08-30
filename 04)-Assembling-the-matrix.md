@@ -17,3 +17,7 @@ If you want to merge two sets of measurements you need to:
 - run again python run_assemblematrix.py
 
 p.s. If you have a lot of measurements and not a powerful computer, it is possible to split the process 'year by year' and then merge the matrix of all years!
+
+NOTE (2):
+
+If you run assemblematrix and then you kill the process, before running it again you have to change the paths in order that both are pointing to assemble matrix folder.
