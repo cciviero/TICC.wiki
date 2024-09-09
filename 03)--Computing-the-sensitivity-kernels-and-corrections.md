@@ -15,3 +15,5 @@ Remember:
 - you need the file bpf.omega_m inside your folder with measurements. This file contains the filters to get the kernels);
 
 - you need the initial grid (to start with a coarse spacing) in the form of files vertices.h4 and facets.h4 to put inside src_raydata_raymatrix/files ( in the example the grid is 400 km).
+
+- the indent has a limited number of characters (not to long!)
