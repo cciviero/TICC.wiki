@@ -24,4 +24,13 @@ N.B. The indent in line 2 is the indent of the inversion, the two indent in line
 - line 39: the new indent for the resolution test (same as lines 9 and 12 in input file)
 - line 43: the input file
 
-4) Run python resolution_test.py
+4) Run python resolution_test.py (to generate the input structures and compute theoretical travel-times)
+
+5) Go to the folder solvetomo
+
+6) Edit the script run_solvetomo.py using:
+
+- same in_path and out_path: the folder where the resolution test has been designed
+- line 78: indent of the inversion
+
+7) run python run_solvetomo.py (env: ticc38)
