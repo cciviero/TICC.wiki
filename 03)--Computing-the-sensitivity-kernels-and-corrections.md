@@ -17,3 +17,18 @@ Remember:
 - you need the initial grid (to start with a coarse spacing) in the form of files vertices.h4 and facets.h4 to put inside src_raydata_raymatrix/files ( in the example the grid is 400 km).
 
 - the indent has a limited number of characters (not to long!)
+
+
+P.S. If you decide to add the P-diffracted phases, you should change some paths and details in the (i) script add_events.py:
+
+- path to the P-diffracted folder;
+- fmt_dir with the format compatible with the events in the pdiff folder
+
+and in the (ii) input file for raydata_raymatrix.py:
+
+- phase = Pdiff;
+- min_epi = 95; max_epi = 180;
+- req_bands up to band05;
+- and all the related paths.
+
+Then, we should add the output in the assemble matrix folder as done with the other additional data included.
