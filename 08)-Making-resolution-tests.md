@@ -31,6 +31,6 @@ N.B. The indent in line 2 is the indent of the inversion, the two indent in line
 6) Edit the script run_solvetomo.py using:
 
 - same in_path and out_path: the folder where the resolution test has been designed
-- line 78: indent of the inversion
+- line 78: indent of the inversion (output of the in. file, line 9 and 12)
 
 7) run python run_solvetomo.py (env: ticc38)
