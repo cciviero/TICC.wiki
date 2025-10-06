@@ -1,6 +1,6 @@
 A) Go into the ffprocessing folder
 
-B) Add a list of events that we want to process in the selected_events.txt file
+B) Add a list of events that we want to process in the selected_events.txt file OR define year in lines 138-139 of the input file and keep False in line 142 selected_events.
 
 C) Edit the file input_file.in in the inputs folder (see e.g. the file input_ffprocessing_P.ini for tomography Europe). 
 NB: if you want to process just some selected events put 'selected_events = True'; if you want to process an entire year put the flag 'selected_events = False' and add the chosen year in line 139, flag 'evproc_max_year'.
