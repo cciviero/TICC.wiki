@@ -16,6 +16,8 @@ D) run python plt_Lcurve.py
 
 Remember:
 
+- check lines 143 and 146: sometimes you need to add a prefix (e.g., "EU." otherwise it cannot find the tex file)
+
 - go back to the environment (in my case ticc38)
 
 
